@@ -3,6 +3,9 @@ import FAQSchema from "./faq-schema";
 import HuskyFeedingCalculator from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/husky-feeding-calculator",
+  },
   title: "Husky Feeding Calculator | Puppy Tools",
   description:
     "Estimate how much food your Husky should eat daily based on weight, age, and activity level.",

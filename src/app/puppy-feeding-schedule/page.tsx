@@ -3,6 +3,9 @@ import PuppyFeedingScheduleCalculator from "./calculator";
 import FAQSchema from "./faq-schema";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/puppy-feeding-schedule",
+  },
   title: "Puppy Feeding Schedule | Puppy Feeding Times By Age",
   description:
     "Use this puppy feeding schedule to find recommended feeding times, meal frequency, and feeding routines by puppy age.",

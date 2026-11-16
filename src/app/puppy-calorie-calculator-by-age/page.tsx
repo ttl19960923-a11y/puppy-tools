@@ -3,6 +3,9 @@ import FAQSchema from "./faq-schema";
 import PuppyCalorieCalculatorByAge from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/puppy-calorie-calculator-by-age",
+  },
   title: "Puppy Calorie Calculator By Age | Puppy Tools",
   description:
     "Estimate your puppy's daily calorie needs by age, weight, and activity level.",

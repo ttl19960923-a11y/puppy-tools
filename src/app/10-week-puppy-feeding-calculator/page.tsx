@@ -3,6 +3,9 @@ import FAQSchema from "./faq-schema";
 import TenWeekPuppyFeedingCalculator from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/10-week-puppy-feeding-calculator",
+  },
   title: "10 Week Puppy Feeding Calculator | Puppy Tools",
   description:
     "Estimate how much food a 10 week old puppy should eat daily based on weight and breed size.",

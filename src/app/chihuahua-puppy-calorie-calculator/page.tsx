@@ -3,6 +3,9 @@ import FAQSchema from "./faq-schema";
 import ChihuahuaPuppyCalorieCalculator from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/chihuahua-puppy-calorie-calculator",
+  },
   title: "Chihuahua Puppy Calorie Calculator | Puppy Tools",
   description:
     "Estimate your Chihuahua puppy's daily calorie needs based on age, weight, and activity level.",

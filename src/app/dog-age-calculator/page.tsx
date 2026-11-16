@@ -3,6 +3,9 @@ import { Metadata } from "next";
 import DogAgeCalculator from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/dog-age-calculator",
+  },
   title: "Dog Age Calculator | Convert Dog Years To Human Years",
   description:
     "Use this dog age calculator to convert dog years into estimated human years by age and breed size.",

@@ -3,6 +3,9 @@ import DogHeatCycleCalculator from "./calculator";
 import FAQSchema from "./faq-schema";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/dog-heat-cycle-calculator",
+  },
   title: "Dog Heat Cycle Calculator | Puppy Tools",
   description:
     "Estimate your dog's next heat cycle date based on the last heat start date with our free dog heat cycle calculator.",

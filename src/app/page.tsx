@@ -146,12 +146,6 @@ const toolSections = [
         description: "Estimate your dog's daily calorie needs by weight and activity.",
         icon: "🔥",
       },
-      {
-        href: "/dog-calorie-chart-by-breed",
-        title: "Dog Calorie Chart By Breed",
-        description: "View estimated dog calorie needs by breed.",
-        icon: "📊",
-      },
     ],
   },
   {

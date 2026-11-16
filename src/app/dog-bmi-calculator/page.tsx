@@ -3,6 +3,9 @@ import DogBMICalculator from "./calculator";
 import FAQSchema from "./faq-schema";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/dog-bmi-calculator",
+  },
   title: "Dog BMI Calculator | Estimate Dog Body Weight Status",
   description:
     "Use this dog BMI calculator to estimate your dog's body weight status based on weight, height, and body condition. Includes BMI tips, FAQs, and related dog weight tools.",

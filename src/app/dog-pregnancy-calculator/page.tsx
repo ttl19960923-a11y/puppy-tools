@@ -3,6 +3,9 @@ import DogPregnancyCalculator from "./calculator";
 import FAQSchema from "./faq-schema";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/dog-pregnancy-calculator",
+  },
   title: "Dog Pregnancy Calculator | Puppy Tools",
   description:
     "Estimate your dog's due date with our free dog pregnancy calculator.",

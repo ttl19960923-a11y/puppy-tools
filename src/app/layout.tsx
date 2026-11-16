@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://puppy-tools.vercel.app"),
   title: "Puppy Tools | Free Dog & Puppy Calculators",
   description:
     "Free dog and puppy calculators for feeding, calories, water intake, age conversion, pregnancy due dates, growth charts, breed feeding, puppy sleep schedules, and pet care tools.",

@@ -3,6 +3,9 @@ import PuppyAgeChartCalculator from "./calculator";
 import FAQSchema from "./faq-schema";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/puppy-age-chart",
+  },
   title: "Puppy Age Chart | Puppy Growth & Care Stages By Age",
   description:
     "Use this puppy age chart to understand puppy growth, feeding, sleep, training, teething, and care stages by age.",

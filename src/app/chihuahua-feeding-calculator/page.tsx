@@ -3,6 +3,9 @@ import FAQSchema from "./faq-schema";
 import ChihuahuaFeedingCalculator from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/chihuahua-feeding-calculator",
+  },
   title: "Chihuahua Feeding Calculator | Puppy Tools",
   description:
     "Estimate how much food your Chihuahua should eat daily based on weight, age, and activity level.",

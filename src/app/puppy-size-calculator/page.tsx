@@ -3,6 +3,9 @@ import PuppySizeCalculator from "./calculator";
 import FAQSchema from "./faq-schema";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/puppy-size-calculator",
+  },
   title: "Puppy Size Calculator | How Big Will My Puppy Get?",
   description:
     "Estimate your puppy's future adult size based on current weight, age, breed size, and growth stage with our free puppy size calculator.",

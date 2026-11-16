@@ -3,6 +3,9 @@ import PuppyAgeCalculator from "./calculator";
 import FAQSchema from "./faq-schema";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/puppy-age-calculator",
+  },
   title: "Puppy Age Calculator | Convert Puppy Age to Human Years",
   description:
     "Use this puppy age calculator to convert puppy age into estimated human years and understand puppy development stages by age.",

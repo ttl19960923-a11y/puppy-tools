@@ -3,6 +3,9 @@ import PuppyWaterCalculator from "./calculator";
 import FAQSchema from "./faq-schema";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/puppy-water-calculator",
+  },
   title: "Puppy Water Calculator | Estimate Daily Puppy Water Intake",
   description:
     "Use this puppy water calculator to estimate daily puppy water intake by weight, activity level, food type, and weather.",

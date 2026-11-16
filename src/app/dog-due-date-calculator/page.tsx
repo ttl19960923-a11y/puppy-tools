@@ -3,6 +3,9 @@ import DogDueDateCalculator from "./calculator";
 import FAQSchema from "./faq-schema";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/dog-due-date-calculator",
+  },
   title: "Dog Due Date Calculator | Puppy Tools",
   description:
     "Estimate your dog's due date based on the mating date with our free dog due date calculator.",

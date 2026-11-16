@@ -3,6 +3,9 @@ import FAQSchema from "./faq-schema";
 import EightWeekPuppyFeedingCalculator from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/8-week-puppy-feeding-calculator",
+  },
   title: "8 Week Puppy Feeding Calculator | Puppy Tools",
   description:
     "Estimate how much food an 8 week old puppy should eat daily based on weight and breed size.",

@@ -3,6 +3,9 @@ import FAQSchema from "./faq-schema";
 import FrenchBulldogFeedingCalculator from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/french-bulldog-feeding-calculator",
+  },
   title: "French Bulldog Feeding Calculator | Puppy Tools",
   description:
     "Estimate how much food your French Bulldog should eat daily based on weight, age, and activity level.",

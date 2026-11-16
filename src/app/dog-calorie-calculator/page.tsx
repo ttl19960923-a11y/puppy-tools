@@ -3,6 +3,9 @@ import DogCalorieCalculator from "./calculator";
 import FAQSchema from "./faq-schema";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/dog-calorie-calculator",
+  },
   title: "Dog Calorie Calculator | Estimate Daily Dog Calories",
   description:
     "Use this dog calorie calculator to estimate daily dog calories by weight, activity level, breed size, age, and body condition. Includes calorie tips, FAQs, and related dog tools.",

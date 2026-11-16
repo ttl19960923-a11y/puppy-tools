@@ -3,6 +3,9 @@ import FAQSchema from "./faq-schema";
 import PitbullFeedingCalculator from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/pitbull-feeding-calculator",
+  },
   title: "Pitbull Feeding Calculator | Puppy Tools",
   description:
     "Estimate how much food your Pitbull should eat daily based on weight, age, and activity level.",

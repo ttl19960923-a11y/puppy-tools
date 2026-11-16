@@ -3,6 +3,9 @@ import DogWeightCalculator from "./calculator";
 import FAQSchema from "./faq-schema";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/dog-weight-calculator",
+  },
   title: "Dog Weight Calculator | Check Healthy Dog Weight Range",
   description:
     "Use this dog weight calculator to check whether your dog may be underweight, healthy, or overweight based on breed size, weight, and body condition.",

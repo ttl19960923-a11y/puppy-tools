@@ -60,7 +60,6 @@ const routes = [
   "/puppy-calorie-calculator-by-age",
   "/golden-retriever-puppy-calorie-calculator",
   "/chihuahua-puppy-calorie-calculator",
-  "/dog-calorie-chart-by-breed",
   "/2-month-puppy-weight-calculator",
   "/labrador-puppy-growth-chart",
 ];
@@ -68,7 +67,6 @@ const routes = [
 export default function sitemap(): MetadataRoute.Sitemap {
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date(),
     changeFrequency: "weekly",
     priority: route === "" ? 1 : 0.8,
   }));

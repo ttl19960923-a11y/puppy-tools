@@ -3,6 +3,9 @@ import FAQSchema from "./faq-schema";
 import GoldenRetrieverPuppyCalorieCalculator from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/golden-retriever-puppy-calorie-calculator",
+  },
   title: "Golden Retriever Puppy Calorie Calculator | Puppy Tools",
   description:
     "Estimate your Golden Retriever puppy's daily calorie needs based on age, weight, and activity level.",

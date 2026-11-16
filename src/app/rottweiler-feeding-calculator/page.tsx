@@ -3,6 +3,9 @@ import FAQSchema from "./faq-schema";
 import RottweilerFeedingCalculator from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/rottweiler-feeding-calculator",
+  },
   title: "Rottweiler Feeding Calculator | Puppy Tools",
   description:
     "Estimate how much food your Rottweiler should eat daily based on weight, age, and activity level.",

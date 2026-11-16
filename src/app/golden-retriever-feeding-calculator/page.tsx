@@ -3,6 +3,9 @@ import FAQSchema from "./faq-schema";
 import GoldenRetrieverFeedingCalculator from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/golden-retriever-feeding-calculator",
+  },
   title: "Golden Retriever Feeding Calculator | Puppy Tools",
   description:
     "Estimate how much food your Golden Retriever should eat daily based on weight and age.",

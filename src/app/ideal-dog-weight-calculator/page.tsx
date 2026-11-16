@@ -3,6 +3,9 @@ import IdealDogWeightCalculator from "./calculator";
 import FAQSchema from "./faq-schema";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/ideal-dog-weight-calculator",
+  },
   title: "Ideal Dog Weight Calculator | Healthy Dog Weight Range",
   description:
     "Use this ideal dog weight calculator to estimate a healthy dog weight range by breed size, body frame, and body condition.",

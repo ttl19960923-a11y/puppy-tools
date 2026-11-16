@@ -3,6 +3,9 @@ import PuppyWeightPredictor from "./calculator";
 import FAQSchema from "./faq-schema";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/puppy-weight-predictor",
+  },
   title: "Puppy Weight Predictor | Estimate Adult Dog Weight",
   description:
     "Use this puppy weight predictor to estimate future adult dog weight based on current puppy weight, age, and breed size.",

@@ -3,6 +3,9 @@ import DogFeedingCalculator from "./calculator";
 import FAQSchema from "./faq-schema";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/dog-feeding-calculator",
+  },
   title: "Dog Feeding Calculator | Estimate Daily Dog Food Amount",
   description:
     "Use this dog feeding calculator to estimate daily dog food amount by weight, activity level, breed size, and food type. Includes feeding tips, FAQs, and related dog tools.",

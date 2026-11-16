@@ -3,6 +3,9 @@ import FAQSchema from "./faq-schema";
 import DogFeedingChartByAgeCalculator from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/dog-feeding-chart-by-age",
+  },
   title: "Dog Feeding Chart By Age | Puppy, Adult & Senior Dog Feeding",
   description:
     "Use this dog feeding chart by age to estimate feeding routines, meal frequency, and food amount guidance for puppies, adult dogs, and senior dogs.",

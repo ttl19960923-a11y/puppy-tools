@@ -3,6 +3,9 @@ import FAQSchema from "./faq-schema";
 import PoodleFeedingCalculator from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/poodle-feeding-calculator",
+  },
   title: "Poodle Feeding Calculator | Puppy Tools",
   description:
     "Estimate how much food your Poodle should eat daily based on weight, age, and activity level.",

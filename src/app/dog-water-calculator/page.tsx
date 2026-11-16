@@ -3,6 +3,9 @@ import DogWaterCalculator from "./calculator";
 import FAQSchema from "./faq-schema";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/dog-water-calculator",
+  },
   title: "Dog Water Calculator | Estimate Daily Dog Water Intake",
   description:
     "Use this dog water calculator to estimate daily dog water intake based on weight, activity level, food type, and weather.",

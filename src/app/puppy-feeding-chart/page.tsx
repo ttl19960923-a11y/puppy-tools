@@ -3,6 +3,9 @@ import PuppyFeedingChartCalculator from "./calculator";
 import FAQSchema from "./faq-schema";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/puppy-feeding-chart",
+  },
   title: "Puppy Feeding Chart | Puppy Food Amount By Age & Weight",
   description:
     "Use this puppy feeding chart to estimate food amounts by puppy age, weight, breed size, and feeding stage.",

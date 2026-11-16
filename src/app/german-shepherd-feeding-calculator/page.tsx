@@ -3,6 +3,9 @@ import FAQSchema from "./faq-schema";
 import GermanShepherdFeedingCalculator from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/german-shepherd-feeding-calculator",
+  },
   title: "German Shepherd Feeding Calculator | Puppy Tools",
   description:
     "Estimate how much food your German Shepherd should eat daily based on weight and age.",

@@ -3,6 +3,9 @@ import FAQSchema from "./faq-schema";
 import ThreeMonthPuppyFeedingCalculator from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/3-month-puppy-feeding-calculator",
+  },
   title: "3 Month Puppy Feeding Calculator | Puppy Tools",
   description:
     "Estimate how much food a 3 month old puppy should eat daily based on weight, breed size, and activity level.",

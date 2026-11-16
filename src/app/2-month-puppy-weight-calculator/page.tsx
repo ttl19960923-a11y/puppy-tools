@@ -3,6 +3,9 @@ import FAQSchema from "./faq-schema";
 import TwoMonthPuppyWeightCalculator from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/2-month-puppy-weight-calculator",
+  },
   title: "2 Month Puppy Weight Calculator | Puppy Tools",
   description:
     "Estimate a 2 month old puppy's future adult weight based on current weight and breed size.",

@@ -3,6 +3,9 @@ import FAQSchema from "./faq-schema";
 import LabradorPuppyGrowthChartCalculator from "./calculator";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/labrador-puppy-growth-chart",
+  },
   title: "Labrador Puppy Growth Chart | Puppy Tools",
   description:
     "Use our Labrador puppy growth chart and estimator to understand common growth stages and estimate adult weight.",
