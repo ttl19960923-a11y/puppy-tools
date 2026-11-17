@@ -34,7 +34,6 @@ export default function PuppyExerciseCalculator() {
   const [age, setAge] = useState<AgeKey>("6");
   const [size, setSize] = useState<SizeKey>("large");
   const [energy, setEnergy] = useState<EnergyKey>("typical");
-  const [showResult, setShowResult] = useState(true);
 
   const result = useMemo(() => {
     const ageData = ages[age];
@@ -60,9 +59,11 @@ export default function PuppyExerciseCalculator() {
         <div><label className="mb-2 block text-sm font-semibold">Activity style</label><select value={energy} onChange={(e) => setEnergy(e.target.value as EnergyKey)} className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 outline-none focus:border-blue-500">{Object.entries(energies).map(([key, value]) => <option key={key} value={key}>{value.label}</option>)}</select></div>
       </div>
 
-      <button onClick={() => setShowResult(true)} className="mt-6 rounded-2xl bg-blue-600 px-6 py-3 font-semibold text-white transition hover:bg-blue-700">Build My Puppy&apos;s Exercise Plan</button>
+      <p className="mt-6 text-sm font-medium text-blue-700">
+        Your suggested activity plan updates automatically when you change the options above.
+      </p>
 
-      {showResult && <div className="mt-8 rounded-3xl border border-blue-200 bg-blue-50/70 p-6 md:p-7">
+      <div className="mt-8 rounded-3xl border border-blue-200 bg-blue-50/70 p-6 md:p-7" aria-live="polite">
         <p className="text-sm font-semibold text-blue-700">SUGGESTED PLAN FOR {result.ageData.label.toUpperCase()} · {result.sizeData.label.toUpperCase()}</p>
         <h3 className="mt-2 text-3xl font-bold">{result.ageData.focus}</h3>
         <p className="mt-3 max-w-3xl leading-7 text-slate-600">{result.energyData.note} {result.sizeData.note}</p>
@@ -75,7 +76,7 @@ export default function PuppyExerciseCalculator() {
         </div>
 
         <div className="mt-6 rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm leading-6 text-amber-950"><strong>Growth-plate caution:</strong> Avoid sustained forced running, long strenuous hikes, repetitive high jumping, and other high-impact exercise before physical maturity. For {result.sizeData.label.toLowerCase()} dogs, maturity is {result.sizeData.maturity}.</div>
-      </div>}
+      </div>
     </section>
   );
 }

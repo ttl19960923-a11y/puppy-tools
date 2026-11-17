@@ -120,12 +120,7 @@ export default function DogCalorieCalculatorPage() {
                 Dog Weight Calculator
               </a>
 
-              <a
-                href="/dog-calorie-chart-by-breed"
-                className="rounded-2xl border border-slate-200 bg-white p-5 font-semibold hover:border-blue-500"
-              >
-                Dog Calorie Chart By Breed
-              </a>
+
             </div>
           </section>
 

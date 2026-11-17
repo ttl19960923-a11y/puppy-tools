@@ -165,7 +165,6 @@ export default function RootLayout({
                   <a href="/dog-food-calculator">Dog Food Calculator</a>
                   <a href="/dog-feeding-chart-by-age">Dog Feeding Chart By Age</a>
                   <a href="/dog-calorie-calculator">Dog Calorie Calculator</a>
-                  <a href="/dog-calorie-chart-by-breed">Dog Calorie Chart By Breed</a>
                   <a href="/dog-weight-calculator">Dog Weight Calculator</a>
                   <a href="/dog-bmi-calculator">Dog BMI Calculator</a>
                   <a href="/ideal-dog-weight-calculator">Ideal Dog Weight Calculator</a>
