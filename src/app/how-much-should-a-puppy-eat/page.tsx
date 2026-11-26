@@ -11,9 +11,9 @@ export const metadata: Metadata = {
 const breadcrumbSchema = {
   "@context": "https://schema.org", "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://puppy-tools.vercel.app/" },
-    { "@type": "ListItem", position: 2, name: "Puppy Feeding Guides", item: "https://puppy-tools.vercel.app/how-much-should-a-puppy-eat" },
-    { "@type": "ListItem", position: 3, name: "How Much Should a Puppy Eat?", item: "https://puppy-tools.vercel.app/how-much-should-a-puppy-eat" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://mypuppytools.com/" },
+    { "@type": "ListItem", position: 2, name: "Puppy Feeding Guides", item: "https://mypuppytools.com/how-much-should-a-puppy-eat" },
+    { "@type": "ListItem", position: 3, name: "How Much Should a Puppy Eat?", item: "https://mypuppytools.com/how-much-should-a-puppy-eat" },
   ],
 };
 

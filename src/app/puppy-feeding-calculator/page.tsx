@@ -13,9 +13,9 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://puppy-tools.vercel.app/" },
-    { "@type": "ListItem", position: 2, name: "Feeding Tools", item: "https://puppy-tools.vercel.app/#feeding-tools" },
-    { "@type": "ListItem", position: 3, name: "Puppy Feeding Calculator", item: "https://puppy-tools.vercel.app/puppy-feeding-calculator" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://mypuppytools.com/" },
+    { "@type": "ListItem", position: 2, name: "Feeding Tools", item: "https://mypuppytools.com/#feeding-tools" },
+    { "@type": "ListItem", position: 3, name: "Puppy Feeding Calculator", item: "https://mypuppytools.com/puppy-feeding-calculator" },
   ],
 };
 

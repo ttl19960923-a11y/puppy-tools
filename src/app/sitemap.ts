@@ -1,6 +1,6 @@
 import { MetadataRoute } from "next";
 
-const baseUrl = "https://puppy-tools.vercel.app";
+const baseUrl = "https://mypuppytools.com";
 
 const routes = [
   "",
